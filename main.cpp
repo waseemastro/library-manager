@@ -85,6 +85,47 @@ void searchBook() {
 
 =======
 >>>>>>> main
+
+
+void issueBook() {
+    int id;
+    cout << "Enter Book ID to issue: ";
+    cin >> id;
+
+    for (Book& b : books) {
+        if (b.id == id) {
+            if (!b.available) {
+                cout << "Book already issued!\n";
+                return;
+            }
+            b.available = false;
+            cout << "Book issued successfully!\n";
+            return;
+        }
+    }
+    cout << "Book not found!\n";
+}
+
+void returnBook() {
+    int id;
+    cout << "Enter Book ID to return: ";
+    cin >> id;
+
+    for (Book& b : books) {
+        if (b.id == id) {
+            if (b.available) {
+                cout << "Book is already available!\n";
+                return;
+            }
+            b.available = true;
+            cout << "Book returned successfully!\n";
+            return;
+        }
+    }
+    cout << "Book not found!\n";
+}
+
+
 int main() {
     int choice;
 
