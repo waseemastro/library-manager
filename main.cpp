@@ -18,6 +18,7 @@ void addBook() {
 
     cout << "Enter Book ID: ";
     cin >> b.id;
+<<<<<<< HEAD
 
     for (const Book& book : books) {
         if (book.id == b.id) {
@@ -26,6 +27,8 @@ void addBook() {
         }
     }
 
+=======
+>>>>>>> main
     cin.ignore();
 
     cout << "Enter Title: ";
@@ -50,12 +53,17 @@ void displayBooks() {
         cout << "\nID: " << b.id
              << "\nTitle: " << b.title
              << "\nAuthor: " << b.author
+<<<<<<< HEAD
              << "\nStatus: "
+=======
+             << "\nAvailability: "
+>>>>>>> main
              << (b.available ? "Available" : "Issued")
              << "\n";
     }
 }
 
+<<<<<<< HEAD
 void searchBook() {
     int id;
     cout << "Enter Book ID to search: ";
@@ -75,6 +83,8 @@ void searchBook() {
     cout << "Book not found!\n";
 }
 
+=======
+>>>>>>> main
 int main() {
     int choice;
 
@@ -82,7 +92,10 @@ int main() {
         cout << "\n===== LIBRARY MANAGER =====\n";
         cout << "1. Add Book\n";
         cout << "2. Display Books\n";
+<<<<<<< HEAD
         cout << "3. Search Book\n";
+=======
+>>>>>>> main
         cout << "0. Exit\n";
         cout << "Enter choice: ";
 
@@ -91,7 +104,10 @@ int main() {
         switch (choice) {
             case 1: addBook(); break;
             case 2: displayBooks(); break;
+<<<<<<< HEAD
             case 3: searchBook(); break;
+=======
+>>>>>>> main
             case 0: cout << "Goodbye!\n"; break;
             default: cout << "Invalid choice!\n";
         }
